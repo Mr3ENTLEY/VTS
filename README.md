@@ -32,7 +32,7 @@ Vision Therapy Suite makes printable worksheets for optometrists and vision ther
 - **Built-in metronome:** 0–300 BPM, five sounds, accented beats, every-beat or every-bar clicks, tap tempo and a beat light.
 
 ### Both tools
-- **Chart codes.** Every sheet's code (like `V3L1B121042`) brings back the same chart, layout, fonts and print settings. Patient details are never part of it.
+- **Chart codes.** Every sheet's code (like `V2W19VFJW6J`) brings back the same chart, layout, fonts and print settings. Patient details are never part of it.
 - **Packets** of 5, 10 or 20 consecutive sheets, with an optional cover page, instructions and a practice log.
 - **Share card:** choose what goes in the footer (logo, code, details, 50 mm ruler) and add an optional name and date line.
 - **One-tap share:** print, save to Files, AirDrop or email straight from the share sheet.
