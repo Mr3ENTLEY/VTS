@@ -5,7 +5,7 @@
 <p align="center"><strong>Printable, true size, ready in seconds!</strong></p>
 
 <p align="center">
-  <img alt="iOS 17.6+" src="https://img.shields.io/badge/iOS-17.6%2B-black">
+  <img alt="iOS 20.0+" src="https://img.shields.io/badge/iOS-20.0%2B-black">
   <img alt="iPhone and iPad" src="https://img.shields.io/badge/iPhone%20%26%20iPad-universal-black">
   <img alt="SwiftUI" src="https://img.shields.io/badge/SwiftUI-Observation-black">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-none-black">
